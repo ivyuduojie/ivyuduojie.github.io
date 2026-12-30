@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="StyleFit is a fit-first personal styling companion for your real life."><title>StyleFit | Find your fit</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><a class="logo" href="#discover" data-nav="discover">style<span>fit.</span></a><nav aria-label="Main navigation"><button data-nav="discover" aria-current="page">Discover</button><button data-nav="remix">One look, many ways</button><button data-nav="wardrobe">My wardrobe <span id="wardrobe-count"></span></button><button data-nav="challenge">7-day challenge</button><button data-nav="progress">My progress</button></nav><span class="private">PORTFOLIO DEMO</span></header>
+<main id="main">
+<section id="discover" class="page">
+  <div class="hero"><div class="hero-copy"><p class="eyebrow">GET DRESSED FOR YOU</p><h1>Find your fit.<br><em>Feel like yourself.</em></h1><p>Your signature style, rediscovered. Find outfits you love that work with your proportions, comfort and life today.</p><button class="primary" id="style-start">Personalize my style</button></div><div class="hero-pic" role="img" aria-label="Editorial fashion flat lays featuring cream knitwear, tailored trousers and accessories"></div></div>
+  <div class="profile-panel" id="profile-panel" hidden>
+  <div class="section-heading"><div><p class="eyebrow">YOUR STYLE, YOUR CHOICES</p><h2>My Fit Passport</h2></div><button class="quiet" id="profile-close">Close</button></div>
+  <form id="profile-form">
+    <fieldset><legend>Your style</legend><div class="choice-grid" id="styles"></div></fieldset>
+    <fieldset><legend>Fit preferences (optional)</legend><p class="hint">Choose details that help you feel comfortable. No measurements or body type required.</p><div class="choice-grid" id="fits"></div></fieldset>
+    <fieldset><legend>My favourite silhouettes</legend><div class="choice-grid" id="silhouettes"></div></fieldset>
+    <fieldset class="fit-notes"><legend>My fit notes (optional)</legend><p class="hint">Keep separate sizes for your upper and lower body. Clothing sizes vary between brands, so these are reminders, not predicted sizes.</p><div class="fit-fields"><label>Size system<select id="size-system" name="sizeSystem"><option value="">Not specified</option><option>UK</option><option>US / Canada</option><option>EU</option><option>Other</option></select></label><label>Upper-body size<input id="upper-size" name="upperSize" maxlength="24" placeholder="e.g. 14"></label><label>Lower-body size<input id="lower-size" name="lowerSize" maxlength="24" placeholder="e.g. 12"></label></div><p class="hint">These notes are saved only in this browser and aren't shared with anyone.</p></fieldset>
+    <fieldset><legend>Style Memory</legend><p class="hint">Which pieces have you always loved, even as your life or body changes? Choose as many as you like.</p><div class="choice-grid" id="memories"></div><label for="memory-note">A style memory (optional)</label><textarea id="memory-note" name="memoryNote" maxlength="300" rows="2" placeholder="e.g. I miss wearing fitted midi dresses with elegant flats"></textarea><p class="hint">Your selected favourite pieces help order suggestions. This private free-text note is just for your own reflection.</p></fieldset>
+    <fieldset><legend>What are you dressing for?</legend><div class="choice-grid" id="occasions"></div></fieldset>
+    <button class="primary" type="submit">Save my Fit Passport</button>
+  </form></div>
+  <div id="profile-summary" class="profile-summary" hidden></div>
+  <div class="section-heading"><div><p class="eyebrow">THE LOOKBOOK</p><h2>Outfit inspiration</h2><p id="match-description" class="muted">A small collection of everyday outfits to make getting dressed easier.</p></div><div class="filters"><div class="select-wrap"><label for="filter">Occasion</label><select id="filter"><option>All looks</option><option>Everyday</option><option>Work</option><option>Date night</option><option>Social gathering</option><option>Going out</option></select></div><div class="select-wrap"><label for="silhouette-filter">Silhouette</label><select id="silhouette-filter"><option>All silhouettes</option><option>Fitted / bodycon</option><option>Tailored</option><option>Relaxed</option></select></div></div></div>
+  <div class="outfit-grid" id="looks"></div>
+  <div class="note">Outfits are original illustrative concepts, not retail listings or guaranteed size matches. Fit depends on garment cut, fabric and individual preference.</div>
+  <div class="remix-teaser"><div><h2>One look, many ways.</h2><p>Love a piece already? See how it can take you from everyday to a special occasion.</p></div><button class="secondary" data-nav="remix">Explore styling ideas</button></div>
+</section>
+<section id="remix" class="page" hidden>
+  <div class="page-intro"><p class="eyebrow">KEEP THE PIECE. CHANGE THE STYLING.</p><h1>One look, <em>many ways.</em></h1><p>Start with a familiar garment and see three ways to wear it. The same aesthetic can work across different lives and personal preferences.</p></div>
+  <div class="remix-controls"><div><label for="remix-base">Choose a signature piece</label><select id="remix-base"><option value="dress">Black fitted midi dress</option><option value="blazer">Cream tailored blazer</option></select></div><div class="remix-prompt"><strong id="remix-title">Black fitted midi dress</strong><p id="remix-detail" class="muted">One dress, three combinations. Use similar pieces from your own wardrobe.</p></div></div>
+  <div id="remix-looks" class="outfit-grid"></div>
+  <div class="note">These are original AI-generated editorial illustrations, not photographs of actual customers. The looks are styling ideas, not verified garment fit or accessibility claims. Adjust for your own comfort, mobility, coverage and preferences.</div>
+</section>
+<section id="wardrobe" class="page" hidden>
+  <div class="page-intro"><p class="eyebrow">SHOP YOUR OWN CLOSET</p><h1>My wardrobe<span>.</span></h1><p>Make more of what you already own. Add a few favourite pieces, then mix them into a look.</p></div>
+  <div class="columns">
+    <div class="panel"><h2>Add a piece</h2><form id="wardrobe-form"><label for="piece-name">Garment name</label><input id="piece-name" maxlength="60" required placeholder="e.g. Cream cotton shirt"><label for="piece-cat">Category</label><select id="piece-cat"><option>Top</option><option>Bottom</option><option>Dress</option><option>Layer</option><option>Shoes</option><option>Accessory</option></select><label for="piece-color">Colour</label><input id="piece-color" maxlength="30" placeholder="e.g. Cream"><button class="primary" type="submit">Add to wardrobe</button></form></div>
+    <div class="panel"><h2>Your pieces <span class="count" id="piece-total">0</span></h2><div id="pieces"></div><button class="secondary" id="mix-look">Create an outfit from my wardrobe</button><div id="mixed" aria-live="polite"></div></div>
+  </div>
+  <div class="section-heading"><div><p class="eyebrow">YOUR FAVOURITES</p><h2>Saved looks</h2></div></div><div id="saved-looks" class="outfit-grid"></div>
+</section>
+<section id="challenge" class="page" hidden>
+  <div class="page-intro"><p class="eyebrow">A LITTLE EXPERIMENT</p><h1>7 days of <em>getting dressed.</em></h1><p>Try one small styling activity at your own pace. Wear what feels comfortable, use what you own, and learn what you love.</p></div>
+  <div class="challenge-top"><div><h2 id="challenge-progress">0 of 7 completed</h2><div class="progress-track"><div id="progress-bar"></div></div></div><span id="challenge-pct">0%</span></div><div id="tasks" class="tasks"></div>
+</section>
+<section id="progress" class="page" hidden>
+  <div class="page-intro"><p class="eyebrow">PERSONAL DEMO TESTING</p><h1>My progress<span>.</span></h1><p>Real interaction records in this browser only. Try the demo; your activity is not sent to the founder or counted as market adoption.</p></div>
+  <div class="northstar"><div><p class="eyebrow">MY MOST USEFUL LOOKS</p><h2 id="useful-count">0</h2></div><div><h3>Looks worn and worth repeating</h3><p id="useful-definition">No looks recorded yet. Try a look, then tell us if you'd wear it again.</p></div></div>
+  <div class="metric-grid" id="metrics"></div>
+  <div class="columns">
+    <div class="panel"><h2>My style &amp; confidence journal</h2><p class="muted">Record a personal experience, not a rating of your body. Use the lookbook to also record a look you actually wore.</p><form id="feedback-form"><label for="mood">How did getting dressed feel? (optional)</label><select id="mood"><option value="">Prefer not to say</option><option>Like myself</option><option>Comfortable and at ease</option><option>Still experimenting</option><option>Not quite myself today</option></select><label for="feedback">Your observations</label><textarea id="feedback" maxlength="500" rows="4" placeholder="What did you learn about your style today?" required></textarea><button class="primary" type="submit">Save observation</button></form><div id="feedback-list"></div></div>
+    <div class="panel"><h2>Product metrics</h2><dl id="metric-definitions"><dt>Activation</dt><dd id="activation-def"></dd><dt>Repeat use</dt><dd id="return-def"></dd><dt>7-day retention</dt><dd id="retention-def"></dd><dt>30-day retention</dt><dd id="retention-30-def"></dd><dt>Repeat outfit use</dt><dd id="repeat-def"></dd><dt>Looks worn</dt><dd id="worn-def"></dd><dt>External user adoption</dt><dd>Not measured. This prototype has no shared tracking.</dd></dl><button id="export-summary" class="secondary">Export usage summary</button><button id="export" class="quiet">Export my full private data (JSON)</button><p class="hint">Your preferences and events are stored on this device. No background tracking or personal measurements are sent to a server.</p><button class="quiet danger" id="reset">Clear my local test data</button></div>
+  </div>
+</section>
+</main>
+<footer><span class="logo small">style<span>fit.</span></span><span>Designed for the way you live.</span><span><a href="../../#work">Back to portfolio</a></span></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="look-dialog"><div id="dialog-content"></div><button id="close-dialog" class="secondary">Close look</button></dialog>
+</body></html>

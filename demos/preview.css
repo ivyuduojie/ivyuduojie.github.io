@@ -1,0 +1,15 @@
+html.artifact-preview,html.artifact-preview body{margin:0!important;padding:0!important;overflow:hidden;background:#eaf0ed!important;overscroll-behavior:none}
+html.artifact-preview body>header,html.artifact-preview body>.skip,html.artifact-preview .demo>p,html.artifact-preview .demo>h1,html.artifact-preview .demo>.demo-banner,html.artifact-preview .demo>section,html.artifact-preview .demo>.actions{display:none!important}
+html.artifact-preview .demo{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+html.artifact-preview .retail-app,html.artifact-preview .journey,html.artifact-preview .artifact-app{margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+html.artifact-preview .retail-kpis{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+html.artifact-preview .retail-kpi{padding:9px 8px}
+html.artifact-preview .retail-kpi strong{font-size:1.26rem}
+html.artifact-preview .retail-main{padding:13px}
+html.artifact-preview #line-chart{height:145px}
+html.artifact-preview .report-panel{padding:11px}
+html.artifact-preview .journey-stage{opacity:1!important}
+html.artifact-preview .journey-head{padding:12px 18px}
+html.artifact-preview .journey .phone-grid{padding:12px 20px}
+html.artifact-preview .journey-stage .phone-shell{height:475px}
+html.artifact-preview .artifact-body{padding:16px}

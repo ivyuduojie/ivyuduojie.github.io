@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mobile Banking Adoption Prototype | Ivy Uduojie</title>
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="lending.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="container header-inner"><a href="../" class="brand">Ivy Uduojie<small>Product &amp; Business Analysis</small></a><nav aria-label="Navigation"><a href="../#work">Portfolio</a><a href="../work/credit-risk.html">Product case study</a></nav></div></header>
+<main class="container demo" id="main">
+<p class="eyebrow">Independent product prototype · Mobile banking</p>
+<h1>Digital Lending Transformation</h1>
+<p class="lead">Explore a mobile banking journey from salary account onboarding and activation to voluntary personal loan discovery, application and follow-up.</p>
+<div class="demo-banner"><strong>Fictional app and sample activity.</strong> No bank connection, personal data, real accounts, lending offers, eligibility decisions or submissions. Not an employer product.</div>
+<div class="journey" id="journey">
+<div class="journey-head"><div><b>Cedar mobile</b><span>Independent mobile banking concept</span></div><div class="field journey-select"><label for="scenario">Sample customer journey</label><select id="scenario"><option value="new">New salary account customer</option><option value="existing">Existing salary account customer</option></select></div><button type="button" class="button secondary" id="restart">Start over</button></div>
+<div class="phone-grid">
+  <div class="journey-stage current" id="stage-0"><h2>Salary account onboarding</h2>
+    <div class="phone-shell"><div class="phone-camera"></div><div class="phone-header"><b>Cedar mobile</b><span>Account</span></div><div class="phone-progress"><i style="width:33%"></i></div>
+    <div class="phone-main">
+      <p class="phone-overline">YOUR EVERYDAY BANKING</p><h3 id="account-heading">Set up your salary account</h3><p class="phone-desc" id="account-description">See how a new customer might get started and reach their first meaningful value action.</p>
+      <div class="account-card"><span>Salary account</span><strong id="account-balance">$0.00</strong><small id="account-state">Not yet set up · sample only</small></div>
+      <div class="phone-field"><small>Setup status</small><b id="setup-state">Not started</b></div>
+      <div class="phone-field"><small>First salary deposit</small><b id="deposit-state">Not yet received</b></div>
+      <button class="phone-button" id="account-action">Set up sample account</button>
+      <button class="phone-button plain" id="open-app" disabled>Open mobile app</button>
+      <p class="phone-note">No employer details or actual payment required.</p>
+    </div></div><p class="stage-caption">Activation means reaching a meaningful value action, not just creating an account.</p>
+  </div>
+  <div class="journey-stage" id="stage-1"><h2>Mobile app &amp; discovery</h2>
+    <div class="phone-shell"><div class="phone-camera"></div><div class="phone-header"><b>Cedar mobile</b><span>Home</span></div><div class="phone-progress"><i style="width:66%"></i></div>
+    <div class="phone-main">
+      <p class="phone-overline">WELCOME TO YOUR APP</p><h3>Your banking, in one place</h3>
+      <div class="account-card small-account"><span>Salary account</span><strong id="home-balance">$0.00</strong><small id="home-state">Complete sample setup first.</small></div>
+      <div class="loan-tile"><span>OPTIONAL PRODUCT</span><h3>Personal loan</h3><p>Explore an illustrative application journey if it suits your needs. Browsing is not an offer or eligibility check.</p><button class="phone-button" id="discover-loan" disabled>Explore personal loan</button><button class="phone-button plain" id="not-now" disabled>Not now</button></div>
+      <p class="phone-note" id="home-feedback" aria-live="polite">Complete salary account onboarding to explore the app.</p>
+    </div></div><p class="stage-caption">Discoverability and customer choice support responsible cross-product adoption.</p>
+  </div>
+  <div class="journey-stage" id="stage-2"><h2>Personal loan adoption</h2>
+    <div class="phone-shell"><div class="phone-camera"></div><div class="phone-header"><b>Cedar mobile</b><span>Personal loan</span></div><div class="phone-progress"><i style="width:100%"></i></div>
+    <div class="phone-main">
+      <p class="phone-overline">ILLUSTRATIVE APPLICATION</p><h3 id="loan-heading">Personal loan</h3>
+      <p class="phone-desc" id="loan-description">Explore the product from the sample mobile home screen to begin.</p>
+      <div id="loan-inputs">
+        <div class="phone-field amount-field"><label for="loan-amount">Sample requested amount</label><select id="loan-amount" disabled><option value="1000">$1,000</option><option value="2500" selected>$2,500</option><option value="5000">$5,000</option></select></div>
+        <div class="phone-advice">This demonstration does not calculate rates, affordability, approval or eligibility.</div>
+        <button class="phone-button" id="review-loan" disabled>Review sample request</button>
+        <button class="phone-button plain" id="save-loan" disabled>Save for later</button>
+      </div>
+      <div id="loan-result" hidden class="phone-result pending" aria-live="polite"><b id="result-title"></b><p id="result-description"></p></div>
+      <button class="phone-button" id="submit-loan" hidden>Record demo request</button>
+      <button class="phone-button plain" id="back-loan" hidden>Back to mobile app</button>
+      <p class="phone-note">Nothing is sent to a bank. A real lender would perform independent assessment.</p>
+    </div></div><p class="stage-caption">Separate discovery, application intent, completed requests and actual funded adoption.</p>
+  </div>
+</div>
+<div class="journey-foot"><span>Interactive fictional workflow · all activity stays in this demonstration session</span><span id="step-status" aria-live="polite">Salary account onboarding</span></div>
+</div>
+<section class="panel session-panel" aria-label="Demo activity"><h2>Demo activity</h2><p>These are your sample actions in this session, not product performance or customer statistics.</p><div class="session-grid"><div><span>Salary account activation</span><strong id="metric-activation">Not yet</strong></div><div><span>Personal loan discovery</span><strong id="metric-discovery">Not yet</strong></div><div><span>Request recorded</span><strong id="metric-request">Not yet</strong></div><div><span>Return to app</span><strong id="metric-return">Not yet</strong></div></div></section>
+<section class="panel"><h2>Product decisions and measurement</h2><p>The product hypothesis is that a useful salary account experience may create a natural discovery opportunity for other relevant products, without pressuring customers to borrow.</p><div class="measurement-grid"><div><h3>Activation &amp; adoption</h3><p>Measure account setup completion, first qualifying salary deposit and voluntary loan discovery.</p></div><div><h3>Conversion &amp; value</h3><p>Separate application starts, completed requests and loans funded after normal review. Monitor abandonment and reasons for opting out.</p></div><div><h3>Retention &amp; guardrails</h3><p>Measure 30-day active salary-account users and repeat app use; monitor complaints, customer clarity and risk outcomes. Loan uptake alone is not proof of retention or viability.</p></div></div><p class="phone-note">Proposed metrics only. The prototype has no verified customer cohort or real adoption, retention, conversion or revenue results.</p></section>
+<div class="actions"><a class="button secondary" href="../work/credit-risk.html">Read the product case study</a><a class="button secondary" href="../work/lending-growth.html">Banking experience</a><a class="button secondary" href="../#work">Back to portfolio</a></div>
+</main><script src="lending-prototype.js"></script></body></html>

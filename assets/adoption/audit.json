@@ -1,0 +1,18 @@
+{
+  "dataset": "OULAD UCI 349",
+  "source_url": "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset",
+  "doi": "10.24432/C5KK69",
+  "paper_doi": "10.1038/sdata.2017.171",
+  "license": "CC BY 4.0",
+  "zip_sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+  "registrations": 32593,
+  "unique_learners": 28785,
+  "source_click_rows": 10655280,
+  "eligible_first_12_week_click_rows": 4505275,
+  "eligible_first_12_week_clicks": 16214866,
+  "presentations": 22,
+  "modules": 7,
+  "regions": 13,
+  "aggregated_groups": 282,
+  "checks": "unique join keys, reconciled row counts, denominator and subset checks passed"
+}
